@@ -1,0 +1,18 @@
+﻿<Window x:Class="WpfApp2.MainWindow"
+               xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Главное окно" Height="300" Width="400">
+    <Grid Margin="10">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" MinHeight="87"/>
+            <RowDefinition Height="Auto" MinHeight="79"/>
+            <RowDefinition Height="61.84"/>
+            <RowDefinition Height="37.12"/>
+        </Grid.RowDefinitions>
+
+        <Button x:Name="InputTextButton" Content="Ввести текст" Margin="36,15,44,24" Click="InputTextButton_Click" Grid.Row="0" BorderBrush="White" Foreground="#FFFAFAFA" Background="#FF7B00FF" FontSize="18"/>
+        <Button x:Name="CheckChangesButton" Content="Открыть блокнот" Margin="36,8,44,18" Click="CheckChangesButton_Click" Grid.Row="1" Background="#FF7B00FF" BorderBrush="White" Foreground="White" FontSize="18"/>
+        <Button x:Name="AuthorizeButton" Content="Авторизация" Margin="36,5,44,10" Click="AuthorizeButton_Click" Grid.Row="2" Background="#FF7B00FF" BorderBrush="White" Foreground="White" FontSize="18"/>
+        <TextBlock x:Name="StatusTextBlock" Grid.Row="3" Margin="0,1,0,0" Foreground="#FF7B00FF"/>
+    </Grid>
+</Window>
